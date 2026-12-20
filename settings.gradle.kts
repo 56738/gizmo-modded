@@ -10,14 +10,14 @@ pluginManagement {
 }
 
 plugins {
-    id("net.fabricmc.fabric-loom-repositories") version "1.18-SNAPSHOT"
+    id("net.fabricmc.fabric-loom-repositories") version "1.20.2"
     id("net.neoforged.moddev.repositories") version "2.0.149"
 }
 
 dependencyResolutionManagement {
     versionCatalogs {
         create("fabricApiLibs") {
-            from("net.fabricmc.fabric-api:fabric-api-catalog:0.161.0+26.3")
+            from("net.fabricmc.fabric-api:fabric-api-catalog:0.170.0+26.4.1")
         }
     }
 

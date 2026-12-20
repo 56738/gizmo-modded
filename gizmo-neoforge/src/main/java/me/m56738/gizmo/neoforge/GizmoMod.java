@@ -12,7 +12,7 @@ import java.util.function.Supplier;
 public class GizmoMod {
     public static final String MOD_ID = "gizmo";
 
-    private static final DeferredRegister<AttachmentType<?>> ATTACHMENT_TYPES = DeferredRegister.create(NeoForgeRegistries.ATTACHMENT_TYPES, MOD_ID);
+    private static final DeferredRegister<AttachmentType<?>> ATTACHMENT_TYPES = DeferredRegister.create(NeoForgeRegistries.Keys.ATTACHMENT_TYPES, MOD_ID);
 
     public static final Supplier<AttachmentType<Boolean>> GIZMO_MARKER = ATTACHMENT_TYPES.register("gizmo",
             () -> AttachmentType.builder(() -> false).build());
