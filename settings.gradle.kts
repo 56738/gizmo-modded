@@ -11,7 +11,7 @@ pluginManagement {
 
 plugins {
     id("net.fabricmc.fabric-loom-repositories") version "1.20.2"
-    id("net.neoforged.moddev.repositories") version "2.0.149"
+    id("net.neoforged.moddev.repositories") version "2.0.152"
 }
 
 dependencyResolutionManagement {
